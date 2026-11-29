@@ -1,5 +1,5 @@
 ;======================================================
-; TRAFFIC LIGHT: By Cesar Juarez Vasquez, Kevin Vargas, and Camila Vaca
+; TRAFFIC LIGHT: By Cesar Juarez Vasquez, Kevin Cardenas, and Camila Vaca
 ; ATmega328P - 16Mhz
 ;
 ; Green:  5 seconds, then yellow.      
